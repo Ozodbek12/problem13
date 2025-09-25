@@ -1,0 +1,19 @@
+#include <iostream>
+#include <cmath>
+#include <iomanip>
+
+using namespace std;
+
+int main() {
+    double s;
+    cin >> s;
+
+    double area = (3 * sqrt(3) / 2) * s * s;
+
+    cout << fixed << setprecision(4);
+    cout << "The area of the hexagon is " << area << endl;
+
+    return 0;
+}
+
+
